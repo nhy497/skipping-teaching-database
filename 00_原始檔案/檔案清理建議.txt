@@ -1,0 +1,25 @@
+檔案清理建議
+=====================
+
+🗑️ 可刪除的檔案：
+1. pdf_reader.py (早期測試版本)
+2. simple_pdf_reader.py (早期測試版本)  
+3. 教繩課程分析報告.txt (已被最終版取代)
+
+💾 建議保留的檔案：
+1. professional_pdf_extractor.py (專業PDF提取工具)
+2. generate_report.py (報告生成工具)
+3. 教繩課程綜合分析報告_最終版.txt (最終完整報告)
+4. 教繩課程專業分析報告.txt (專業提取版本)
+5. 所有 *_extracted.txt 檔案 (原始提取數據)
+
+📋 清理後目錄結構：
+- 保留核心PDF檔案
+- 保留有效Python工具
+- 保留最終報告和提取數據
+- 移除重複和測試檔案
+
+💡 未來使用：
+- 有新PDF時可直接使用 professional_pdf_extractor.py
+- 需要快速報告時可用 generate_report.py
+- 參考最終版報告作為教學改進指南
